@@ -1,5 +1,9 @@
 # Emberfall Duels
 
+[![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/2wsdgv/emberfall-duels/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/2wsdgv/emberfall-duels/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+
 An original, complete card battler that plays offline in a desktop browser.
 Built for the make.fun bounty "Make the best card game"
 (best-card-game-20261218-0000).
